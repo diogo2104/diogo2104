@@ -26,6 +26,16 @@ Desenvolvo soluções web, desktop e mobile, APIs REST e sistemas de gestão, co
 | [Portal Lagoinha](https://github.com/diogo2104/Site-PortalLagoinha) | Projeto web para divulgação de conteúdo local. |
 | [Portfólio](https://github.com/diogo2104/portifolio) | Apresentação profissional e projetos. |
 
+## Outros projetos públicos
+
+- [Projeto Embras](https://github.com/diogo2104/projeto-embras) — aplicação de gerenciamento de publicidades com Angular, Rails e PostgreSQL.
+- [Estruturador de Dados](https://github.com/diogo2104/Estruturador-de-dados) — protótipo de interface para organização e visualização de dados.
+- [Mario Runner](https://github.com/diogo2104/Mario-Runner) — estudo de JavaScript, eventos e animações.
+
+## Engenharia e qualidade
+
+Os READMEs descrevem o escopo e as limitações de cada projeto. Consulte a aba Actions para acompanhar as verificações automatizadas quando disponíveis. Os repositórios de aplicação incluem orientações de segurança e proteção de arquivos de ambiente. Projetos demonstrativos não são apresentados como produtos homologados.
+
 ## De Paula Systems
 Empresa voltada ao desenvolvimento de software personalizado, automação e soluções digitais. Entre os projetos de negócio estão AgroGesys e DP Construsys, além de sistemas comerciais. O acesso ao código de produtos pode ser restrito.
 
@@ -38,3 +48,9 @@ Arquitetura de software, DevOps, Linux, cibersegurança e boas práticas de enge
 - [Portfólio online](https://portifolio-diogo.netlify.app/)
 - [LinkedIn](https://www.linkedin.com/in/diogo-alessandro-643575294)
 - [GitHub](https://github.com/diogo2104)
+
+---
+
+## About me (English)
+
+Full-stack software developer based in Brazil, focused on business applications, REST APIs, web and mobile development. Interested in software architecture, secure development and automation. Explore the repositories above for project documentation and technical examples.
