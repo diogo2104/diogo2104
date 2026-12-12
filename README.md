@@ -9,20 +9,20 @@ Desenvolvo soluções web, desktop e mobile, APIs REST e sistemas de gestão, co
 ## Tecnologias
 | Área | Tecnologias |
 | --- | --- |
-| Backend | Java, Spring Boot, Ruby on Rails, Node.js, Rust |
-| Frontend | React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS |
+| Backend | Java, Spring Boot, Ruby on Rails, Node.js, Rust, PHP |
+| Frontend | React, Angular, TypeScript, JavaScript, HTML, CSS, Tailwind CSS |
 | Mobile | React Native, Expo |
-| Banco de dados | PostgreSQL, SQLite |
-| Ferramentas | Git, GitHub, Docker, Linux, Figma |
+| Banco de dados | PostgreSQL, MySQL, SQLite |
+| Ferramentas | Git, GitHub, GitHub Actions, Docker, Linux, Figma |
 
 ## Projetos públicos em destaque
 | Projeto | Descrição |
 | --- | --- |
-| [SecureTask API](https://github.com/diogo2104/securetask-rust-api) | Demonstração de API REST em Rust, autenticação e persistência. |
+| [SecureTask API](https://github.com/diogo2104/securetask-rust-api) | API REST demonstrativa em Rust, JWT e PostgreSQL. |
 | [ChocaFácil Mobile](https://github.com/diogo2104/chocafacil-mobile) | Aplicativo Android offline para acompanhamento de chocagens. |
-| [Sistema Creperia](https://github.com/diogo2104/sistem-creperia) | Projeto de gestão comercial com React e Rails. |
+| [Sistema Creperia](https://github.com/diogo2104/sistem-creperia) | Protótipo React com estrutura Rails e regras de domínio em revisão. |
 | [Sistema de Vendas Java](https://github.com/diogo2104/sistemas-de-vendas-em-java) | Protótipo desktop com Java Swing. |
-| [Sistema de Vendas React](https://github.com/diogo2104/Sistemas-de-Vendas-React) | Interface web para gestão comercial. |
+| [Sistema de Vendas React](https://github.com/diogo2104/Sistemas-de-Vendas-React) | Interface React e backend PHP/MySQL em revisão. |
 | [Portal Lagoinha](https://github.com/diogo2104/Site-PortalLagoinha) | Projeto web para divulgação de conteúdo local. |
 | [Portfólio](https://github.com/diogo2104/portifolio) | Apresentação profissional e projetos. |
 
@@ -53,4 +53,18 @@ Arquitetura de software, DevOps, Linux, cibersegurança e boas práticas de enge
 
 ## About me (English)
 
-Full-stack software developer based in Brazil, focused on business applications, REST APIs, web and mobile development. Interested in software architecture, secure development and automation. Explore the repositories above for project documentation and technical examples.
+Full-stack software developer based in Brazil, with a degree in Systems Analysis and Development and ongoing studies in Software Engineering. I work on business applications, REST APIs and web and mobile interfaces. My focus is Java/Spring Boot, React and relational databases, with public technical examples in Rust, PHP and Ruby on Rails.
+
+### Selected public work
+
+| Project | Technical focus |
+| --- | --- |
+| [SecureTask API](https://github.com/diogo2104/securetask-rust-api) | Rust, Axum, JWT, PostgreSQL |
+| [ChocaFácil Mobile](https://github.com/diogo2104/chocafacil-mobile) | React Native, Expo, offline SQLite |
+| [Projeto Embras](https://github.com/diogo2104/projeto-embras) | Angular, Rails, PostgreSQL |
+| [React Sales System](https://github.com/diogo2104/Sistemas-de-Vendas-React) | React, PHP, MySQL |
+| [De Paula Systems](https://github.com/diogo2104/depaulasystems) | Institutional website and public project showcase |
+
+These repositories include prototypes and work in progress. Review each README and the actual test and CI status for validation details.
+
+[Portfolio](https://portifolio-diogo.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/diogo-alessandro-643575294)
