@@ -36,6 +36,19 @@ Desenvolvo soluções web, desktop e mobile, APIs REST e sistemas de gestão, co
 
 Os READMEs descrevem o escopo e as limitações de cada projeto. Consulte a aba Actions para acompanhar as verificações automatizadas quando disponíveis. Os repositórios de aplicação incluem orientações de segurança e proteção de arquivos de ambiente. Projetos demonstrativos não são apresentados como produtos homologados.
 
+## Arquitetura e evidências técnicas
+
+A documentação descreve o código publicado e suas limitações. As revisões em pull requests ainda não são releases homologadas.
+
+| Projeto | Arquitetura | Verificações |
+| --- | --- | --- |
+| SecureTask API | [Arquitetura](https://github.com/diogo2104/securetask-rust-api/blob/main/docs/architecture-overview.md) | [Actions](https://github.com/diogo2104/securetask-rust-api/actions) |
+| ChocaFácil | [Arquitetura](https://github.com/diogo2104/chocafacil-mobile/blob/main/docs/ARQUITETURA.md) | [Verificação](https://github.com/diogo2104/chocafacil-mobile/blob/main/docs/VERIFICACAO.md) |
+| Embras | [Arquitetura](https://github.com/diogo2104/projeto-embras/blob/main/docs/architecture-overview.md) | [Actions](https://github.com/diogo2104/projeto-embras/actions) |
+| Vendas React | [Arquitetura](https://github.com/diogo2104/Sistemas-de-Vendas-React/blob/main/docs/architecture-overview.md) | [Actions](https://github.com/diogo2104/Sistemas-de-Vendas-React/actions) |
+| Vendas Java | [Arquitetura](https://github.com/diogo2104/sistemas-de-vendas-em-java/blob/main/docs/architecture-overview.md) | [Actions](https://github.com/diogo2104/sistemas-de-vendas-em-java/actions) |
+| Creperia | [Arquitetura](https://github.com/diogo2104/sistem-creperia/blob/main/docs/architecture-overview.md) | [Pull requests](https://github.com/diogo2104/sistem-creperia/pulls) |
+
 ## De Paula Systems
 Empresa voltada ao desenvolvimento de software personalizado, automação e soluções digitais. Entre os projetos de negócio estão AgroGesys e DP Construsys, além de sistemas comerciais. O acesso ao código de produtos pode ser restrito.
 
