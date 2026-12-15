@@ -49,6 +49,14 @@ A documentação descreve o código publicado e suas limitações. As revisões 
 | Vendas Java | [Arquitetura](https://github.com/diogo2104/sistemas-de-vendas-em-java/blob/main/docs/architecture-overview.md) | [Actions](https://github.com/diogo2104/sistemas-de-vendas-em-java/actions) |
 | Creperia | [Arquitetura](https://github.com/diogo2104/sistem-creperia/blob/main/docs/architecture-overview.md) | [Pull requests](https://github.com/diogo2104/sistem-creperia/pulls) |
 
+### Evidências e estado de validação
+
+- [Auditoria de qualidade dos 12 repositórios](docs/auditoria-final-2026-12-15.md) — inventário, dependências e critérios de entrega.
+- [Validação técnica de 15/12/2026](docs/validacao-2026-12-15.md) — resultados de testes isolados e limitações.
+- [Integração e testes de revisão](docs/integracao-testes-2026-12-14.md) — commits de sincronização e verificações reproduzíveis.
+
+Os testes executados localmente não equivalem a homologação completa. As revisões funcionais ainda estão abertas, e a execução remota dos workflows exige diagnóstico. O objetivo é apresentar evidências verificáveis, não indicadores de aprovação sem execução.
+
 ## De Paula Systems
 Empresa voltada ao desenvolvimento de software personalizado, automação e soluções digitais. Entre os projetos de negócio estão AgroGesys e DP Construsys, além de sistemas comerciais. O acesso ao código de produtos pode ser restrito.
 
