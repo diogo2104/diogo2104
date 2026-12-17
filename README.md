@@ -35,6 +35,8 @@ Meu foco é Java/Spring Boot, React e bancos relacionais; os exemplos públicos 
 
 Registro decisões técnicas, testes, limitações e critérios de integração para distinguir código publicado de alterações ainda em revisão.
 
+**[Relatório final do GitHub Master — 17/12/2026](docs/encerramento-github-master-2026-12-17.md):** inventário dos 12 repositórios, evidências das sete etapas e critérios ainda necessários para homologação.
+
 - **Qualidade:** [resultados e hashes dos testes de 17/12](docs/qualidade-testes-2026-12-17.md).
 - **Segurança:** [auditoria e revisão de credenciais](docs/seguranca-2026-12-16.md).
 - **Dependências:** [inventário e lockfiles](docs/dependencias-2026-12-16.md).
